@@ -152,3 +152,4 @@ organizations:
       - name: opensearch-flux
       - name: workload-advisor
       - name: index-digest
+      - name: opensearch-swift
