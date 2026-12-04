@@ -12,5 +12,7 @@ services:
       - RESOURCE_CONFIG=${RESOURCE_CONFIG}
       - OPERATION_CONFIG=${OPERATION_CONFIG}
       - ADDITIONAL_RESOURCE_CONTEXT=${ADDITIONAL_RESOURCE_CONTEXT}
+    volumes:
+      - ../.env:/usr/share/app/.env:ro
     ports:
       - '${PORT}:3000'
